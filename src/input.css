@@ -13,3 +13,17 @@
 html {
   scrollbar-gutter: stable;
 }
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: clip;
+  }
+
+  #root {
+    width: 100%;
+    margin-inline: auto;
+  }
+}
