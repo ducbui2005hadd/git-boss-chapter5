@@ -8,7 +8,7 @@ export default defineConfig({
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
-  base: 'https://github.com/ducbui2005hadd/git-boss-chapter5',
+  base: '/git-boss-chapter5/',
   plugins: [
     react(),
     babel({ presets: [reactCompilerPreset()] }),
