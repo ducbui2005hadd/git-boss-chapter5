@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", Arial, sans-serif;
+  --color-surface: #030712;
+  --color-card: #090d16;
+  --color-line: #171f33;
+  --color-ink: #f9fafb;
+  --color-muted: #9ca3af;
+  --color-brand: #2563eb;
+  --color-brand-dark: #1d4ed8;
+}
